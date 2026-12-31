@@ -1,10 +1,10 @@
 {
   "source": "Tribunal Superior Eleitoral — Dados Abertos, Candidatos 2026",
   "sourceUrl": "https://dadosabertos.tse.jus.br/dataset/candidatos-2026",
-  "updatedAt": "2026-12-31T06:55:50.638864+00:00",
+  "updatedAt": "2026-12-31T20:00:23.916543+00:00",
   "counts": {
-    "deputy_federal": 7803,
     "deputy_state": 11728,
+    "deputy_federal": 7803,
     "senator": 319,
     "governor": 201,
     "president": 14
@@ -10671,16 +10671,6 @@
       "photo": "./candidate-photos/60002542212.jpeg"
     },
     {
-      "id": "60002554044",
-      "office": "deputy_federal",
-      "state": "CE",
-      "name": "JESSICA MACAXEIRA",
-      "number": "1544",
-      "party": "MDB",
-      "situation": "#NE",
-      "photo": "./candidate-photos/60002554044.jpeg"
-    },
-    {
       "id": "60002542440",
       "office": "deputy_federal",
       "state": "CE",
@@ -10689,6 +10679,16 @@
       "party": "MDB",
       "situation": "#NE",
       "photo": "./candidate-photos/60002542440.jpeg"
+    },
+    {
+      "id": "60002554044",
+      "office": "deputy_federal",
+      "state": "CE",
+      "name": "JESSICA MACAXEIRA",
+      "number": "1544",
+      "party": "MDB",
+      "situation": "#NE",
+      "photo": "./candidate-photos/60002554044.jpeg"
     },
     {
       "id": "60002542447",
@@ -89901,16 +89901,6 @@
       "photo": "./candidate-photos/50002543977.jpeg"
     },
     {
-      "id": "50002550346",
-      "office": "deputy_state",
-      "state": "BA",
-      "name": "MARCOS SEGURO",
-      "number": "27123",
-      "party": "DC",
-      "situation": "#NE",
-      "photo": "./candidate-photos/50002550346.jpeg"
-    },
-    {
       "id": "50002543993",
       "office": "deputy_state",
       "state": "BA",
@@ -89919,6 +89909,16 @@
       "party": "DC",
       "situation": "#NE",
       "photo": "./candidate-photos/50002543993.jpeg"
+    },
+    {
+      "id": "50002550346",
+      "office": "deputy_state",
+      "state": "BA",
+      "name": "MARCOS SEGURO",
+      "number": "27123",
+      "party": "DC",
+      "situation": "#NE",
+      "photo": "./candidate-photos/50002550346.jpeg"
     },
     {
       "id": "50002543982",
@@ -89941,16 +89941,6 @@
       "photo": "./candidate-photos/50002543981.jpeg"
     },
     {
-      "id": "50002550348",
-      "office": "deputy_state",
-      "state": "BA",
-      "name": "SARGENTO IGOR MANDACARU",
-      "number": "27190",
-      "party": "DC",
-      "situation": "#NE",
-      "photo": "./candidate-photos/50002550348.jpeg"
-    },
-    {
       "id": "50002543972",
       "office": "deputy_state",
       "state": "BA",
@@ -89959,6 +89949,16 @@
       "party": "DC",
       "situation": "#NE",
       "photo": "./candidate-photos/50002543972.jpeg"
+    },
+    {
+      "id": "50002550348",
+      "office": "deputy_state",
+      "state": "BA",
+      "name": "SARGENTO IGOR MANDACARU",
+      "number": "27190",
+      "party": "DC",
+      "situation": "#NE",
+      "photo": "./candidate-photos/50002550348.jpeg"
     },
     {
       "id": "50002543983",
@@ -134681,16 +134681,6 @@
       "photo": "./candidate-photos/150002540246.jpeg"
     },
     {
-      "id": "150002554321",
-      "office": "deputy_state",
-      "state": "PB",
-      "name": "TERESA CARNEIRO FELICIANO",
-      "number": "15556",
-      "party": "MDB",
-      "situation": "#NE",
-      "photo": "./candidate-photos/150002554321.jpeg"
-    },
-    {
       "id": "150002540226",
       "office": "deputy_state",
       "state": "PB",
@@ -134699,6 +134689,16 @@
       "party": "MDB",
       "situation": "#NE",
       "photo": "./candidate-photos/150002540226.jpeg"
+    },
+    {
+      "id": "150002554321",
+      "office": "deputy_state",
+      "state": "PB",
+      "name": "TERESA CARNEIRO FELICIANO",
+      "number": "15556",
+      "party": "MDB",
+      "situation": "#NE",
+      "photo": "./candidate-photos/150002554321.jpeg"
     },
     {
       "id": "150002540236",
@@ -200381,16 +200381,6 @@
       "photo": "./candidate-photos/250002541312.jpeg"
     },
     {
-      "id": "250002554075",
-      "office": "senator",
-      "state": "SP",
-      "name": "GUTO SCHIAVETTO",
-      "number": "144",
-      "party": "MISSÃO",
-      "situation": "#NE",
-      "photo": "./candidate-photos/250002554075.jpeg"
-    },
-    {
       "id": "250002553928",
       "office": "senator",
       "state": "SP",
@@ -200399,6 +200389,16 @@
       "party": "MISSÃO",
       "situation": "#NE",
       "photo": "./candidate-photos/250002553928.jpeg"
+    },
+    {
+      "id": "250002554075",
+      "office": "senator",
+      "state": "SP",
+      "name": "GUTO SCHIAVETTO",
+      "number": "144",
+      "party": "MISSÃO",
+      "situation": "#NE",
+      "photo": "./candidate-photos/250002554075.jpeg"
     },
     {
       "id": "250002541365",
